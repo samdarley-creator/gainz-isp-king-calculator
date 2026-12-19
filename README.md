@@ -33,3 +33,19 @@ npm run dev
 npm run build
 npm run check
 ```
+
+## GitHub Pages
+
+The production build uses relative asset paths so it can be hosted at the repository root or under `/gainz-isp-king-calculator/`.
+
+A workflow in `.github/workflows/pages.yml` builds `main` and deploys the site. If Pages is not enabled yet, turn it on in the repository settings:
+
+1. Open **Settings → Pages**
+2. Set **Source** to **GitHub Actions**, or deploy from the `gh-pages` branch / `/docs` folder on `main`
+3. Save
+
+After Pages is live, the King links are:
+
+- `https://samdarley-creator.github.io/gainz-isp-king-calculator/?king=chandler`
+- `https://samdarley-creator.github.io/gainz-isp-king-calculator/?king=wyatt`
+- `https://samdarley-creator.github.io/gainz-isp-king-calculator/?king=jacob`
